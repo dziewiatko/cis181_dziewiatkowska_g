@@ -212,7 +212,7 @@ select{
     font-size: 14px;
 }
 
-select:focus-visible{
+select:hover{
     font-size: 14.5px;
 }
 
